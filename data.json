@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09T23:18:46+05:00",
+ "generated_at": "2026-12-10T02:22:08+05:00",
  "counter": 113741319,
  "periods": {
   "all": {
    "label": "Всё время",
    "from": "2026-10-22",
-   "to": "2026-12-09",
+   "to": "2026-12-10",
    "site": {
-    "visits": 2767.0,
+    "visits": 2768.0,
     "users": 2105.0,
     "opens": 624.0,
     "cart_add": 1.0,
@@ -257,12 +257,12 @@
   },
   "today": {
    "label": "Сегодня",
-   "from": "2026-12-09",
-   "to": "2026-12-09",
+   "from": "2026-12-10",
+   "to": "2026-12-10",
    "site": {
-    "visits": 12.0,
-    "users": 11.0,
-    "opens": 2.0,
+    "visits": 1.0,
+    "users": 1.0,
+    "opens": 0.0,
     "cart_add": 0.0,
     "orders": 0.0,
     "sends": 0.0,
@@ -286,8 +286,8 @@
    },
    "rows": [
     {
-     "id": "716666638",
-     "name": "Епк / Ручки / Конструктор",
+     "id": "716657694",
+     "name": "РСЯ / Десктопы / За клики",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -320,8 +320,25 @@
      "cart_send": 0
     },
     {
-     "id": "716657694",
-     "name": "РСЯ / Десктопы / За клики",
+     "id": "716748006",
+     "name": "Епк / Сети / Дизайн",
+     "state": "SUSPENDED",
+     "imps": 0,
+     "clicks": 0,
+     "ctr": 0.0,
+     "cpc": 0.0,
+     "cost": 0.0,
+     "visits": 0,
+     "users": 0,
+     "opens": 0,
+     "orders": 0,
+     "sends": 0,
+     "cart_add": 0,
+     "cart_send": 0
+    },
+    {
+     "id": "716747998",
+     "name": "Епк / Поиск / Дизайн",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -354,8 +371,8 @@
      "cart_send": 0
     },
     {
-     "id": "716748006",
-     "name": "Епк / Сети / Дизайн",
+     "id": "716666638",
+     "name": "Епк / Ручки / Конструктор",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -373,23 +390,6 @@
     {
      "id": "716708993",
      "name": "Епк / Ручки / Распил",
-     "state": "SUSPENDED",
-     "imps": 0,
-     "clicks": 0,
-     "ctr": 0.0,
-     "cpc": 0.0,
-     "cost": 0.0,
-     "visits": 0,
-     "users": 0,
-     "opens": 0,
-     "orders": 0,
-     "sends": 0,
-     "cart_add": 0,
-     "cart_send": 0
-    },
-    {
-     "id": "716747998",
-     "name": "Епк / Поиск / Дизайн",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -425,46 +425,46 @@
   },
   "week": {
    "label": "7 дней",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
+   "from": "2026-12-04",
+   "to": "2026-12-10",
    "site": {
-    "visits": 249.0,
-    "users": 190.0,
-    "opens": 97.0,
+    "visits": 185.0,
+    "users": 140.0,
+    "opens": 76.0,
     "cart_add": 0.0,
     "orders": 1.0,
     "sends": 0.0,
     "cart_send": 0.0
    },
    "totals": {
-    "imps": 8861,
-    "clicks": 153,
-    "cost": 1476.2,
-    "visits": 143.0,
-    "users": 140.0,
-    "opens": 73.0,
+    "imps": 6655,
+    "clicks": 109,
+    "cost": 1061.4,
+    "visits": 97.0,
+    "users": 96.0,
+    "opens": 56.0,
     "orders": 1.0,
     "sends": 0.0,
     "cart_add": 0.0,
     "cart_send": 0.0,
-    "ctr": 1.7266674190271978,
-    "cpc": 9.648366013071895,
-    "cpa_order": 1476.2,
-    "cpa_open": 20.221917808219178
+    "ctr": 1.6378662659654395,
+    "cpc": 9.737614678899083,
+    "cpa_order": 1061.4,
+    "cpa_open": 18.95357142857143
    },
    "rows": [
     {
      "id": "716890266",
      "name": "merqa.ru от 30.11.26",
      "state": "",
-     "imps": 846,
-     "clicks": 76,
-     "ctr": 8.98,
-     "cpc": 19.42,
-     "cost": 1476.2,
-     "visits": 72.0,
-     "users": 69.0,
-     "opens": 40.0,
+     "imps": 630,
+     "clicks": 60,
+     "ctr": 9.52,
+     "cpc": 17.69,
+     "cost": 1061.4,
+     "visits": 55.0,
+     "users": 54.0,
+     "opens": 32.0,
      "orders": 1.0,
      "sends": 0.0,
      "cart_add": 0.0,
@@ -474,14 +474,14 @@
      "id": "716657317",
      "name": "merqa.ru от 24.11.26",
      "state": "",
-     "imps": 4923,
-     "clicks": 60,
-     "ctr": 1.22,
+     "imps": 3605,
+     "clicks": 37,
+     "ctr": 1.03,
      "cpc": 0.0,
      "cost": 0.0,
-     "visits": 56.0,
-     "users": 56.0,
-     "opens": 25.0,
+     "visits": 34.0,
+     "users": 34.0,
+     "opens": 20.0,
      "orders": 0,
      "sends": 0,
      "cart_add": 0.0,
@@ -491,22 +491,22 @@
      "id": "716641960",
      "name": "merqa.ru от 24.11.26",
      "state": "",
-     "imps": 3092,
-     "clicks": 17,
-     "ctr": 0.55,
+     "imps": 2420,
+     "clicks": 12,
+     "ctr": 0.5,
      "cpc": 0.0,
      "cost": 0.0,
-     "visits": 15.0,
-     "users": 15.0,
-     "opens": 8.0,
+     "visits": 8.0,
+     "users": 8.0,
+     "opens": 4.0,
      "orders": 0,
      "sends": 0,
      "cart_add": 0.0,
      "cart_send": 0
     },
     {
-     "id": "716666638",
-     "name": "Епк / Ручки / Конструктор",
+     "id": "716657694",
+     "name": "РСЯ / Десктопы / За клики",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -539,8 +539,25 @@
      "cart_send": 0
     },
     {
-     "id": "716657694",
-     "name": "РСЯ / Десктопы / За клики",
+     "id": "716748006",
+     "name": "Епк / Сети / Дизайн",
+     "state": "SUSPENDED",
+     "imps": 0,
+     "clicks": 0,
+     "ctr": 0.0,
+     "cpc": 0.0,
+     "cost": 0.0,
+     "visits": 0,
+     "users": 0,
+     "opens": 0,
+     "orders": 0,
+     "sends": 0,
+     "cart_add": 0,
+     "cart_send": 0
+    },
+    {
+     "id": "716747998",
+     "name": "Епк / Поиск / Дизайн",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -573,8 +590,8 @@
      "cart_send": 0
     },
     {
-     "id": "716748006",
-     "name": "Епк / Сети / Дизайн",
+     "id": "716666638",
+     "name": "Епк / Ручки / Конструктор",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -592,23 +609,6 @@
     {
      "id": "716708993",
      "name": "Епк / Ручки / Распил",
-     "state": "SUSPENDED",
-     "imps": 0,
-     "clicks": 0,
-     "ctr": 0.0,
-     "cpc": 0.0,
-     "cost": 0.0,
-     "visits": 0,
-     "users": 0,
-     "opens": 0,
-     "orders": 0,
-     "sends": 0,
-     "cart_add": 0,
-     "cart_send": 0
-    },
-    {
-     "id": "716747998",
-     "name": "Епк / Поиск / Дизайн",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -644,11 +644,11 @@
   },
   "month": {
    "label": "30 дней",
-   "from": "2026-11-10",
-   "to": "2026-12-09",
+   "from": "2026-11-11",
+   "to": "2026-12-10",
    "site": {
-    "visits": 2728.0,
-    "users": 2091.0,
+    "visits": 2717.0,
+    "users": 2089.0,
     "opens": 624.0,
     "cart_add": 1.0,
     "orders": 28.0,
@@ -899,15 +899,15 @@
  "hourly": [
   {
    "h": 0,
-   "visits": 0.0,
+   "visits": 1.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
   },
   {
    "h": 1,
-   "visits": 1.0,
-   "opens": 1.0,
+   "visits": 0.0,
+   "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
   },
@@ -920,7 +920,7 @@
   },
   {
    "h": 3,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
@@ -941,7 +941,7 @@
   },
   {
    "h": 6,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
@@ -969,14 +969,14 @@
   },
   {
    "h": 10,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
   },
   {
    "h": 11,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
@@ -990,21 +990,21 @@
   },
   {
    "h": 13,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
   },
   {
    "h": 14,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
   },
   {
    "h": 15,
-   "visits": 2.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
@@ -1025,8 +1025,8 @@
   },
   {
    "h": 18,
-   "visits": 1.0,
-   "opens": 1.0,
+   "visits": 0.0,
+   "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
   },
@@ -1039,7 +1039,7 @@
   },
   {
    "h": 20,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
@@ -1053,7 +1053,7 @@
   },
   {
    "h": 22,
-   "visits": 1.0,
+   "visits": 0.0,
    "opens": 0.0,
    "orders": 0.0,
    "sends": 0.0
@@ -1067,16 +1067,6 @@
   }
  ],
  "daily": [
-  {
-   "d": "2026-11-26",
-   "visits": 369.0,
-   "users": 328.0,
-   "opens": 59.0,
-   "cart_add": 1.0,
-   "orders": 1.0,
-   "sends": 0.0,
-   "cart_send": 1.0
-  },
   {
    "d": "2026-11-27",
    "visits": 524.0,
@@ -1202,6 +1192,16 @@
    "visits": 12.0,
    "users": 11.0,
    "opens": 2.0,
+   "cart_add": 0.0,
+   "orders": 0,
+   "sends": 0,
+   "cart_send": 0
+  },
+  {
+   "d": "2026-12-10",
+   "visits": 1.0,
+   "users": 1.0,
+   "opens": 0.0,
    "cart_add": 0.0,
    "orders": 0,
    "sends": 0,
