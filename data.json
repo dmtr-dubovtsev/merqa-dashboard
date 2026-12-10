@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:05:37+05:00",
+ "generated_at": "2026-12-11T03:38:59+05:00",
  "counter": 113741319,
  "periods": {
   "all": {
@@ -303,6 +303,57 @@
      "cart_send": 0
     },
     {
+     "id": "716657694",
+     "name": "РСЯ / Десктопы / За клики",
+     "state": "SUSPENDED",
+     "imps": 0,
+     "clicks": 0,
+     "ctr": 0.0,
+     "cpc": 0.0,
+     "cost": 0.0,
+     "visits": 0,
+     "users": 0,
+     "opens": 0,
+     "orders": 0,
+     "sends": 0,
+     "cart_add": 0,
+     "cart_send": 0
+    },
+    {
+     "id": "716747998",
+     "name": "Епк / Поиск / Дизайн",
+     "state": "SUSPENDED",
+     "imps": 0,
+     "clicks": 0,
+     "ctr": 0.0,
+     "cpc": 0.0,
+     "cost": 0.0,
+     "visits": 0,
+     "users": 0,
+     "opens": 0,
+     "orders": 0,
+     "sends": 0,
+     "cart_add": 0,
+     "cart_send": 0
+    },
+    {
+     "id": "716708067",
+     "name": "Епк / Ручки / Кухни",
+     "state": "SUSPENDED",
+     "imps": 0,
+     "clicks": 0,
+     "ctr": 0.0,
+     "cpc": 0.0,
+     "cost": 0.0,
+     "visits": 0,
+     "users": 0,
+     "opens": 0,
+     "orders": 0,
+     "sends": 0,
+     "cart_add": 0,
+     "cart_send": 0
+    },
+    {
      "id": "716748006",
      "name": "Епк / Сети / Дизайн",
      "state": "SUSPENDED",
@@ -337,23 +388,6 @@
      "cart_send": 0
     },
     {
-     "id": "716712010",
-     "name": "Епк / Автотаргетинг / Весь сайт",
-     "state": "SUSPENDED",
-     "imps": 0,
-     "clicks": 0,
-     "ctr": 0.0,
-     "cpc": 0.0,
-     "cost": 0.0,
-     "visits": 0,
-     "users": 0,
-     "opens": 0,
-     "orders": 0,
-     "sends": 0,
-     "cart_add": 0,
-     "cart_send": 0
-    },
-    {
      "id": "716666638",
      "name": "Епк / Ручки / Конструктор",
      "state": "SUSPENDED",
@@ -371,42 +405,8 @@
      "cart_send": 0
     },
     {
-     "id": "716708067",
-     "name": "Епк / Ручки / Кухни",
-     "state": "SUSPENDED",
-     "imps": 0,
-     "clicks": 0,
-     "ctr": 0.0,
-     "cpc": 0.0,
-     "cost": 0.0,
-     "visits": 0,
-     "users": 0,
-     "opens": 0,
-     "orders": 0,
-     "sends": 0,
-     "cart_add": 0,
-     "cart_send": 0
-    },
-    {
-     "id": "716657694",
-     "name": "РСЯ / Десктопы / За клики",
-     "state": "SUSPENDED",
-     "imps": 0,
-     "clicks": 0,
-     "ctr": 0.0,
-     "cpc": 0.0,
-     "cost": 0.0,
-     "visits": 0,
-     "users": 0,
-     "opens": 0,
-     "orders": 0,
-     "sends": 0,
-     "cart_add": 0,
-     "cart_send": 0
-    },
-    {
-     "id": "716747998",
-     "name": "Епк / Поиск / Дизайн",
+     "id": "716712010",
+     "name": "Епк / Автотаргетинг / Весь сайт",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -539,8 +539,8 @@
      "cart_send": 0
     },
     {
-     "id": "716748006",
-     "name": "Епк / Сети / Дизайн",
+     "id": "716747998",
+     "name": "Епк / Поиск / Дизайн",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -573,8 +573,8 @@
      "cart_send": 0
     },
     {
-     "id": "716643821",
-     "name": "Епк / Ручки / Шкафы",
+     "id": "716748006",
+     "name": "Епк / Сети / Дизайн",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -590,8 +590,8 @@
      "cart_send": 0
     },
     {
-     "id": "716712010",
-     "name": "Епк / Автотаргетинг / Весь сайт",
+     "id": "716643821",
+     "name": "Епк / Ручки / Шкафы",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
@@ -624,8 +624,8 @@
      "cart_send": 0
     },
     {
-     "id": "716747998",
-     "name": "Епк / Поиск / Дизайн",
+     "id": "716712010",
+     "name": "Епк / Автотаргетинг / Весь сайт",
      "state": "SUSPENDED",
      "imps": 0,
      "clicks": 0,
